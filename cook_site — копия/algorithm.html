@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Решение алгоритмической задачи</title>
+    <style>
+        a:hover { background-color: yellow; }
+        a.active { background-color: red; }
+    </style>
+</head>
+<body>
+    <h1>Меню</h1>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="info.html">О себе</a></li>
+        <li><a href="info2.html">Рецепты</a></li>
+        <li><a href="info3.html">Советы</a></li>
+        <li><a href="gallery.html">Галерея блюд</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="forms.html">Формы</a></li>
+        <li><a href="dom.html">DOM_JS. Считываем информацию из DOM</a></li>
+        <li><a href="change.html">Изменяем кириллицу на латиницу по клику</a></li>
+        <li><a href="algorithm.html" class="active">Решение алгоритмической задачи</a></li>
+        <li><a href="info.html#contacts">Контакты (закладка)</a></li>
+        <li><a href="https://www.hse.ru/" target="_blank">ВШЭ (внешний)</a></li>
+        <li><a href="https://github.com/vmarshirov/g06u28" target="_blank">Курс (внешний)</a></li>
+        <li><a href="https://www.hse.ru/" target="_blank"><img src="https://www.hse.ru/data/2019/05/21/1509496816/logo.png" width="20" alt="hse"></a></li>
+    </ul>
+<head>
+    <meta charset="UTF-8">
+    <title>Решение задачи</title>
+</head>
+<body>
+
+<h2>Задача</h2>
+<p>Можно ли в квадратном зале площадью S поместить круглую сцену радиусом R так, чтобы от стены до сцены был проход не менее K?</p>
+<p><b>Формула:</b> 2*R + 2*K ≤ √S</p>
+
+<hr>
+
+S: <input type="number" id="S" value="100"><br><br>
+R: <input type="number" id="R" value="3"><br><br>
+K: <input type="number" id="K" value="1"><br><br>
+
+<button onclick="reshat()">Проверить</button>
+
+<p>Результат: <span id="otvet">ещё не считали</span></p>
+
+<script>
+function reshat() {
+    let S = Number(document.getElementById('S').value);
+    let R = Number(document.getElementById('R').value);
+    let K = Number(document.getElementById('K').value);
+
+    let storona = Math.sqrt(S);      // сторона квадрата
+    let nuzhno = 2 * R + 2 * K;      // сколько места нужно
+
+    if (nuzhno <= storona) {
+        document.getElementById('otvet').innerText = "Да, можно";
+    } else {
+        document.getElementById('otvet').innerText = "Нет, нельзя";
+    }
+}
+    </script>
+</body>
+</html>

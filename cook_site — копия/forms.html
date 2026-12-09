@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Формы</title>
+    <style>
+        a:hover { background-color: yellow; }
+        a.active { background-color: red; }
+    </style>
+</head>
+<body>
+    <h1>Меню</h1>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="info.html">О себе</a></li>
+        <li><a href="info2.html">Рецепты</a></li>
+        <li><a href="info3.html">Советы</a></li>
+        <li><a href="gallery.html">Галерея блюд</a></li>
+        <li><a href="table.html">Таблица</a></li>
+        <li><a href="forms.html" class="active">Формы</a></li>
+        <li><a href="dom.html">DOM_JS. Считываем информацию из DOM</a></li>
+        <li><a href="change.html">Изменяем кириллицу на латиницу по клику</a></li>
+        <li><a href="algorithm.html">Решение алгоритмической задачи</a></li>
+        <li><a href="info.html#contacts">Контакты (закладка)</a></li>
+        <li><a href="https://www.hse.ru/" target="_blank">ВШЭ (внешний)</a></li>
+        <li><a href="https://github.com/vmarshirov/g06u28" target="_blank">Курс (внешний)</a></li>
+        <li><a href="https://www.hse.ru/" target="_blank"><img src="https://www.hse.ru/data/2019/05/21/1509496816/logo.png" width="20" alt="hse"></a></li>
+    </ul>
+
+    <h2>Форма 1: Личные контактные данные</h2>
+    <form action="https://httpbin.org/post" method="post" target="_blank">
+        <p>Фамилия: <input type="text" name="surname" value="Архипова"></p>
+        <p>Имя: <input type="text" name="firstname" value="Ольга"></p>
+        <p>Группа: <input type="text" name="group" value="БИ-21"></p>
+        <p>Мобильный телефон: <input type="tel" name="phone"></p>
+        <p>Электронная почта: <input type="email" name="email"></p>
+        <p>Дата отправки: <input type="date" name="send_date"></p>
+        <p><input type="submit" value="Отправить"> <input type="reset" value="Очистить"></p>
+    </form>
+
+    <h2>Форма 2: Заказ / отзыв о рецепте</h2>
+    <form action="https://httpbin.org/post" method="post" target="_blank">
+        <p>Ваше имя (text): <input type="text" name="customer_name" value="Гость"></p>
+        <p>Количество порций (number): <input type="number" name="portions" min="1" max="20" value="4"></p>
+        <p>Сложность рецепта (radio):
+            <input type="radio" name="difficulty" value="easy" checked> Лёгкий
+            <input type="radio" name="difficulty" value="medium"> Средний
+            <input type="radio" name="difficulty" value="hard"> Сложный
+        </p>
+        <p>Ингредиенты, которые есть (checkbox):
+            <input type="checkbox" name="ingredients" value="eggs" checked> Яйца
+            <input type="checkbox" name="ingredients" value="flour"> Мука
+            <input type="checkbox" name="ingredients" value="sugar" checked> Сахар
+        </p>
+        <p>Дата заказа (date): <input type="date" name="order_date" value="2026-10-14"></p>
+        <p>Пароль для подтверждения (password): <input type="password" name="confirm_pass" value="cook123"></p>
+        <input type="hidden" name="form_type" value="recipe_order">
+        <input type="hidden" name="site_theme" value="cooking">
+        <p>Комментарий / пожелания:<br><textarea name="comment" cols="40" rows="3">Хочу попробовать шарлотку!</textarea></p>
+        <p><input type="submit" value="Отправить"> <input type="reset" value="Очистить"></p>
+    </form>
+</body>
+</html>

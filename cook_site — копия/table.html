@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблица</title>
+    <style>
+        a:hover { background-color: yellow; }
+        a.active { background-color: red; }
+        table {
+            background-image: url('https://picsum.photos/id/292/800/400');
+            background-size: cover;
+            border-collapse: collapse;
+        }
+        td, th {
+            border: 1px solid black;
+            padding: 8px;
+            background-color: rgba(255,255,255,0.8);
+        }
+    </style>
+</head>
+<body>
+    <h1>Меню</h1>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="info.html">О себе</a></li>
+        <li><a href="info2.html">Рецепты</a></li>
+        <li><a href="info3.html">Советы</a></li>
+        <li><a href="gallery.html">Галерея блюд</a></li>
+        <li><a href="table.html" class="active">Таблица</a></li>
+        <li><a href="forms.html">Формы</a></li>
+        <li><a href="dom.html">DOM_JS. Считываем информацию из DOM</a></li>
+        <li><a href="change.html">Изменяем кириллицу на латиницу по клику</a></li>
+        <li><a href="algorithm.html">Решение алгоритмической задачи</a></li>
+        <li><a href="info.html#contacts">Контакты (закладка)</a></li>
+        <li><a href="https://www.hse.ru/" target="_blank">ВШЭ (внешний)</a></li>
+        <li><a href="https://github.com/vmarshirov/g06u28" target="_blank">Курс (внешний)</a></li>
+        <li><a href="https://www.hse.ru/" target="_blank"><img src="https://www.hse.ru/data/2019/05/21/1509496816/logo.png" width="20" alt="hse"></a></li>
+    </ul>
+
+    <h2>Таблица продуктов и рецептов</h2>
+    <p>Таблица с фоновым изображением, изображением в ячейке и гиперссылками.</p>
+
+    <table>
+        <tr>
+            <th>Блюдо</th>
+            <th>Описание</th>
+            <th>Ссылка</th>
+        </tr>
+        <tr>
+            <td><img src="https://picsum.photos/id/292/80/50" alt="суп" width="80"></td>
+            <td>Борщ домашний</td>
+            <td><a href="info2.html">Рецепт</a></td>
+        </tr>
+        <tr>
+            <td colspan="2">Шарлотка</td>
+            <td><a href="https://www.povarenok.ru/" target="_blank">Поварёнок</a></td>
+        </tr>
+    </table>
+</body>
+</html>
